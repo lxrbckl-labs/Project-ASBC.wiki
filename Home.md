@@ -2,6 +2,7 @@
 > Leverage automation and artificial intelligence for monitoring and object detection of Blink camera footage.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
