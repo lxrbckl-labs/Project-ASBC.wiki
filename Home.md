@@ -1,5 +1,5 @@
 # ProjectASBC: Automated Surveillance of Blink Cameras
-Leverage automation and artificial intelligence for monitoring and object detection of Blink camera footage.
+> Leverage automation and artificial intelligence for monitoring and object detection of Blink camera footage.
 
 ---
 ### Why it's discontinued?
